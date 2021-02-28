@@ -18,3 +18,6 @@ Setup Wizard
 
 Usage
 - [[Using the CLI]]
+- [[Monitoring]]
+- [[Logging]]
+- [[Cluster Mode]]
