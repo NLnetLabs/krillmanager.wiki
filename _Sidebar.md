@@ -1,6 +1,6 @@
 [**HOME**](Home)
 
-- [[Initial-Setup]]
+- [[Initial Setup]]
 
 Setup Wizard
 - [[Wizard: Welcome]]
