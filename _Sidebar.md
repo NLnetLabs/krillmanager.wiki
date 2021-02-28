@@ -6,3 +6,4 @@
 Setup Wizard
 - [[Wizard: Welcome]]
 - [[Wizard: Restore from Backup]]
+- [[Wizard: Publication Mode]]
