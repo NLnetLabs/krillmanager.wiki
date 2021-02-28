@@ -1,5 +1,6 @@
 [**HOME**](Home)
 
+- [[Prerequisites]]
 - [[Initial Setup]]
 
 Setup Wizard
