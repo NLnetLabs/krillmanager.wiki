@@ -30,11 +30,11 @@ version if available:
   Upgrading dependencies
   [###############-------------------------] 38% Upgrading dependencies
 
-.. note:: This is an upgrade of Krill **Manager**, which *might not* include an
-          upgrade of Krill, it may just be an upgrade to the Manager itself
-          and/or to one or more of the other components such as NGINX or Rsync.
-          The version number shown is the version number of Krill Manager, not
-          of Krill.
+**Note:** This is an upgrade of Krill **Manager**, which *might not* 
+include an upgrade of Krill, it may just be an upgrade to the Manager 
+itself and/or to one or more of the other components such as NGINX or 
+Rsync. The version number shown is the version number of Krill Manager, 
+not of Krill.
 
 Manual Upgrade
 --------------
