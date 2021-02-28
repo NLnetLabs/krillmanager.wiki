@@ -1,6 +1,3 @@
-Krill Manager
-=============
-
 Krill Manager is a tool for running Krill as a highly available scalable
 service. It brings together all of the puzzle pieces needed to administer and
 run Delegated RPKI with Krill.
